@@ -1,0 +1,411 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101D35;
+    color: white;
+    line-height: 1.6;
+}
+
+/* NAVIGATION BAR */
+header {
+    background: #0B1528;
+    padding: 20px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #F28C28;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #F28C28;
+}
+
+/* HOMEPAGE */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 8%;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.welcome {
+    color: #F28C28;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #F28C28;
+}
+
+.hero h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #D4D9E2;
+}
+
+.hero-content > p:not(.welcome) {
+    color: #C6CEDB;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #F28C28;
+    color: #101D35;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid #F28C28;
+    color: white;
+}
+
+/* PROFILE IMAGE */
+.hero-image img {
+    width: 320px;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 4px solid #F28C28;
+}
+
+/* OTHER SECTIONS */
+section:not(.hero) {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+section:not(.hero) h2 {
+    color: #F28C28;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* FOOTER */
+footer {
+    background: #0B1528;
+    text-align: center;
+    padding: 25px;
+    color: #C6CEDB;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image img {
+        width: 250px;
+        height: 300px;
+    }
+}
+
+/* ABOUT ME */
+.about {
+    background: #14243F;
+}
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+    text-align: left;
+}
+
+.about-content p {
+    color: #D4D9E2;
+    margin-bottom: 20px;
+    font-size: 17px;
+}
+
+/* SKILLS */
+.skills {
+    background: #101D35;
+}
+
+.section-intro {
+    color: #C6CEDB;
+    margin-bottom: 35px;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.skill-card {
+    background: #1C304F;
+    padding: 30px 15px;
+    border-radius: 10px;
+    border-bottom: 3px solid #F28C28;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    background: #263D5F;
+}
+
+.skill-card h3 {
+    color: #F28C28;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    color: #D4D9E2;
+}
+
+/* RESPONSIVE SKILLS */
+@media (max-width: 768px) {
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* SERVICES SECTION */
+
+.services {
+    background: #14243F;
+    padding: 80px 8%;
+}
+
+.services-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.service-card {
+    background: #1C304F;
+    padding: 35px 25px;
+    border-radius: 12px;
+    border-bottom: 3px solid #F28C28;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    background: #263D5F;
+}
+
+.service-icon {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    color: #F28C28;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.service-card p {
+    color: #D4D9E2;
+    line-height: 1.7;
+}
+
+/* RESPONSIVE SERVICES */
+
+@media (max-width: 768px) {
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* CONTACT SECTION */
+
+.contact {
+    background: #101D35;
+    padding: 80px 8%;
+}
+
+.contact-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.contact-info {
+    background: #1C304F;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.contact-item {
+    margin-bottom: 30px;
+}
+
+.contact-item h3 {
+    color: #F28C28;
+    margin-bottom: 10px;
+}
+
+.contact-item p,
+.contact-item a {
+    color: #D4D9E2;
+    text-decoration: none;
+}
+
+.contact-item a:hover {
+    color: #F28C28;
+}
+
+/* CONTACT FORM */
+
+.contact-form {
+    background: #1C304F;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.contact-form h3 {
+    color: #F28C28;
+    margin-bottom: 25px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+    background: #101D35;
+    border: 1px solid #344966;
+    border-radius: 6px;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #F28C28;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    border: none;
+    cursor: pointer;
+}
+
+#formStatus {
+    margin-top: 15px;
+    color: #F28C28;
+}
+
+/* RESPONSIVE CONTACT */
+
+@media (max-width: 768px) {
+    .contact-content {
+        grid-template-columns: 1fr;
+    }
+}
